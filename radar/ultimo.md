@@ -1,29 +1,30 @@
-# Radar de virales de GTA 6 · 2026-11-29
+# Radar de virales de GTA 6 · 2026-11-30
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 29 (Shorts 28, largos 1, medios 0)
+**Candidatos:** 15 (Shorts 13, largos 2, medios 0)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 aura Part- 2.🫣 Bap ka paisa sai PS5 aur GTA6 #PS5 #GTA6 #FunnyReels #GamingMemes #In | Akash Ghibliart Stories | 5.050.669 | ×3354.8 | 0:49 | comedia sobre PS5 y GTA 6 | otro | https://youtu.be/IMpBKJwAl1k |
-| 2 | Xbox Called PS5's GTA 6 Comparison UNFAIR 💀😂 | MrEagle 👑 | 20.355.438 | ×1152.5 | 0:06 | comparación de gráficos de GTA 6 | comparación | https://youtu.be/AZaeb9DvZVQ |
-| 3 | GTA knew exactly what they were doing #gta #gaming #gtaclips #gta6 #timthetatman | The Gamer Update | 5.945.335 | ×823.5 | 0:17 | clip de juego de GTA 6 | otro | https://youtu.be/550sBsEv-Pk |
-| 4 | Found: Kurt Cobain in GTA 6! 🎸 #gta6 #easteregg #nirvana | Vice6HQ | 6.099.256 | ×287.3 | 0:20 | huevo de pascua de Kurt Cobain | pregunta | https://youtu.be/zVfHw0rnLSw |
-| 5 | Ps5 is really struggling with GTA 6 #gta6 #grandtheftauto6 #grandfheftauto6 #xbox #ps5 | whistrey | 3.945.328 | ×256.2 | 0:45 | rendimiento de PS5 en GTA 6 | dato sorprendente | https://youtu.be/WD0XDOdcq_o |
-| 6 | Bro thinks he’s in GTA VI 💀 | Scottyryan | 21.041.327 | ×224.1 | 0:16 | vida real estilo GTA 6 | otro | https://youtu.be/5Xob-VC_bkY |
-| 7 | When Your Own Dad Is In GTA 6 😱🎮 | SpinFactz | 8.333.281 | ×179.1 | 0:29 | padre en el tráiler de GTA 6 | pregunta | https://youtu.be/gKsWRFipinw |
-| 8 | This GTA 6 Glitch Breaks Lucia's Outfit #shorts | Tarell | 4.074.425 | ×128.7 | 0:40 | fallo de atuendo de Lucía | otro | https://youtu.be/E_HDseY0tQ4 |
-| 9 | Gangnam style Trend / VICE CITY / GTA 6 GAMEPLAY#shorts #viral | Mr Ansari Magic  | 6.261.063 | ×102.9 | 0:08 | jugabilidad en Vice City | otro | https://youtu.be/J_qXdC33nF0 |
-| 10 | GTA 6 Has Hidden Car Controls You Should Know About! #gta6 #gaming | dimfected | 4.238.181 | ×102.5 | 0:11 | controles ocultos de vehículos | dato sorprendente | https://youtu.be/SVLtbwxhEro |
+| 1 | GTA 6 bank heist but with PERFECT stealth #gta #gta6 #viral | DoomWZ | 3.217.919 | ×1275.7 | 1:14 | robo al banco con sigilo | otro | https://youtu.be/hwYk3lXt85k |
+| 2 | GTA 6 vs RDR 2 / Meat Cutting Animation Comparison | Pentoplanya | 7.362.840 | ×449.2 | 0:51 | animación de corte de carne | comparación | https://youtu.be/oQkSsHejCR4 |
+| 3 | This is Why GTA 6 Sold 50 Million Copies in Just 7 Days | TIMMATE | 6.780.030 | ×240.1 | 0:11 | ventas millonarias de copias | otro | https://youtu.be/LFN-GGt4CNw |
+| 4 | Agent00 Is ALREADY Using Cheat Codes In GTA 6! 😭💀 | ClipMadeHim | 4.009.064 | ×54.3 | 0:09 | uso de trucos de juego | dato sorprendente | https://youtu.be/4MMrdObsN0s |
+| 5 | NEVER FEED THIS GATOR IN GTA 6 😨 #shorts #gta6 | WBX | 4.210.791 | ×46.8 | 1:03 | cuidado con el caimán | contradicción | https://youtu.be/cV25Trb_2JU |
+| 6 | This is why GTA 6 sold 45 million copies 😂 | Ben-Gun | 4.645.324 | ×29.5 | 0:16 | motivos de ventas del juego | otro | https://youtu.be/ihyWgz-j3Q8 |
+| 7 | Never Help Lucia's Mom in GTA 6 #gta #gta6 #gtavi | ObbersGTA | 4.480.781 | ×21.2 | 1:06 | no ayudar a la madre de Lucia | contradicción | https://youtu.be/_UGQQOhU_2Y |
+| 8 | GTA VI New Kiss or Save Run Spider-man vs Jason Duval Funny Epic Challenge! #spiderman | Bruh Wat | 14.974.082 | ×16.8 | 0:36 | desafío de Spider-Man y Jason | otro | https://youtu.be/EJ-xEtOBGEQ |
+| 9 | Nick Eh 30’s WILD GTA 6￼ DISCOVERY | Ben Esherick | 4.557.159 | ×7.8 | 0:25 | descubrimiento de Nick Eh 30 | dato sorprendente | https://youtu.be/b0w68jY3pEA |
+| 10 | SIGUENDO A LUCIA 24 HORAS EN GTA 6! | EdgarFtw | 4.484.810 | ×6.5 | 1:05 | siguiendo a Lucia 24 horas | otro | https://youtu.be/kDdFqeK4hgs |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | Grand Theft Auto VI | videogamedunkey | 4.634.553 | ×3.1 | 15:53 | Grand Theft Auto VI | otro | https://youtu.be/jPU38VyVVgE |
+| 1 | Can I Convince AI That First Person GTA 6 is REAL Life? | Brecci Plays | 3.024.249 | ×252.2 | 13:53 | primera persona en la vida real | pregunta | https://youtu.be/MsdC1UH3WZY |
+| 2 | Who Can Make The Most Money In GTA 6? (Ft. IShowSpeed) | Kai Cenat Live | 3.995.068 | ×5.0 | 81:09 | quién hace más dinero | pregunta | https://youtu.be/Hcg067atjCU |
 
 ## Medios (3-8 min)
 
@@ -34,18 +35,14 @@ _Ninguno hoy._
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 83; pasan el primer filtro: 51; descartes: no es de GTA 6 0, directo 9, pocas vistas 0, ya visto 23
-- Canales: 42 (13 con mediana guardada, 29 nuevos)
-- Canal UCf_gP4AMRSgAfyzbkeS9k4g: YouTube playlistItems 404: {
-  "error": {
-    "code": 404,
-    "message": "The playlist identified with the request's \u
-- Candidatos (×3 y 10.000 vistas): 29; sin mediana fiable: 1
-- Gemini: 29 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 72; pasan el primer filtro: 37; descartes: no es de GTA 6 0, directo 5, pocas vistas 0, ya visto 30
+- Canales: 30 (18 con mediana guardada, 12 nuevos)
+- Candidatos (×3 y 10.000 vistas): 15; sin mediana fiable: 0
+- Gemini: 15 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **360 unidades** (3 búsquedas)
-- YouTube hoy en total: 360 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **327 unidades** (3 búsquedas)
+- YouTube hoy en total: 327 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
