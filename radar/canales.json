@@ -425,8 +425,8 @@
   "n": 30
  },
  "UCBmD4dNtecesIHGgQnI-l2A": {
-  "fecha": "2026-11-26",
-  "mediana": 2157064.0,
+  "fecha": "2026-12-03",
+  "mediana": 2379349.0,
   "n": 30
  },
  "UCHYmtFLekfqyCbUHquT2s2g": {
@@ -750,8 +750,8 @@
   "n": 14
  },
  "UCXin0u5SrVEBjn5LhOoG97A": {
-  "fecha": "2026-11-19",
-  "mediana": 1264012.5,
+  "fecha": "2026-12-03",
+  "mediana": 1648211.5,
   "n": 30
  },
  "UC8rNKrqBxJqL9izOOMxBJtw": {
@@ -845,8 +845,8 @@
   "n": 30
  },
  "UCHuZmQ0lSW8TG81dVZZh5rw": {
-  "fecha": "2026-11-20",
-  "mediana": 243941.0,
+  "fecha": "2026-12-03",
+  "mediana": 317510.0,
   "n": 30
  },
  "UCC5QkDb2DId8r3oFwY171cw": {
@@ -1055,9 +1055,9 @@
   "n": 30
  },
  "UCHIwQiZhIn6fm5b_IilqBbQ": {
-  "fecha": "2026-11-22",
-  "mediana": 404338.5,
-  "n": 22
+  "fecha": "2026-12-03",
+  "mediana": 243638.5,
+  "n": 30
  },
  "UCMwJJL5FJFuTRT55ksbQ4GQ": {
   "fecha": "2026-12-02",
@@ -1100,8 +1100,8 @@
   "n": 30
  },
  "UCq6VFHwMzcMXbuKyG7SQYIg": {
-  "fecha": "2026-11-23",
-  "mediana": 2589298.0,
+  "fecha": "2026-12-03",
+  "mediana": 2117128.0,
   "n": 30
  },
  "UCdKuE7a2QZeHPhDntXVZ91w": {
@@ -1160,8 +1160,8 @@
   "n": 30
  },
  "UCiYcA0gJzg855iSKMrX3oHg": {
-  "fecha": "2026-11-24",
-  "mediana": 9697721.5,
+  "fecha": "2026-12-03",
+  "mediana": 8352386.0,
   "n": 30
  },
  "UCi7TVXyvrIwqeS9tfYD8UDA": {
@@ -1280,13 +1280,13 @@
   "n": 30
  },
  "UCnSWkrRWNQWNhDusoWr_HXQ": {
-  "fecha": "2026-11-26",
-  "mediana": 3474049.5,
+  "fecha": "2026-12-03",
+  "mediana": 3584195.0,
   "n": 30
  },
  "UCVAYy7_zddIx6USjXscV9Vg": {
-  "fecha": "2026-11-26",
-  "mediana": 659296.0,
+  "fecha": "2026-12-03",
+  "mediana": 431656.5,
   "n": 30
  },
  "UCR1Jltq7vMzGQVtRd-DR5AA": {
@@ -1672,6 +1672,81 @@
  "UCmXH6CX_juGwNFTj3PESdoA": {
   "fecha": "2026-12-02",
   "mediana": 166954.5,
+  "n": 30
+ },
+ "UCfWu2Jg87xIs11ShcHPw9bQ": {
+  "fecha": "2026-12-03",
+  "mediana": 19207.0,
+  "n": 30
+ },
+ "UCbHB60IjlU2mV86j3QNacNA": {
+  "fecha": "2026-12-03",
+  "mediana": 62463.5,
+  "n": 30
+ },
+ "UCMcJo06TgrdDoM2FBRtVMmw": {
+  "fecha": "2026-12-03",
+  "mediana": 88353.0,
+  "n": 26
+ },
+ "UCOfQQoEvDfRn9EdlDJQkqaw": {
+  "fecha": "2026-12-03",
+  "mediana": 446147.5,
+  "n": 30
+ },
+ "UCH9Retp_4j5GNdfP5WBQ2Eg": {
+  "fecha": "2026-12-03",
+  "mediana": 32402.0,
+  "n": 30
+ },
+ "UC-b89a0Fw6pNoP-g-_qLeiw": {
+  "fecha": "2026-12-03",
+  "mediana": 1892652.5,
+  "n": 30
+ },
+ "UC22hWoFNpTHQMNnu7rYoIJw": {
+  "fecha": "2026-12-03",
+  "mediana": 450898.0,
+  "n": 30
+ },
+ "UCX1xppLvuj03ubLio8jslyA": {
+  "fecha": "2026-12-03",
+  "mediana": 1427312,
+  "n": 21
+ },
+ "UCA1eKcNc14rzY2yv6nWfEUw": {
+  "fecha": "2026-12-03",
+  "mediana": 949259.0,
+  "n": 30
+ },
+ "UCm-X6o81nRsXQTmqpyArkBQ": {
+  "fecha": "2026-12-03",
+  "mediana": 1297640.5,
+  "n": 30
+ },
+ "UCjiXtODGCCulmhwypZAWSag": {
+  "fecha": "2026-12-03",
+  "mediana": 2175578,
+  "n": 13
+ },
+ "UCL7Quc9LKG8W5E5DqrNwA9A": {
+  "fecha": "2026-12-03",
+  "mediana": 10762.5,
+  "n": 30
+ },
+ "UCPMUXlRXJnveoI7H40qqEqQ": {
+  "fecha": "2026-12-03",
+  "mediana": 1069393.5,
+  "n": 2
+ },
+ "UCSfxFZFzcpYMbOB3A1rWHAg": {
+  "fecha": "2026-12-03",
+  "mediana": 3460721.5,
+  "n": 30
+ },
+ "UCu4tcJ6MXMwU_8Pt54xr94g": {
+  "fecha": "2026-12-03",
+  "mediana": 2420962.5,
   "n": 30
  }
 }
