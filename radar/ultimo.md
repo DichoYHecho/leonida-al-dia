@@ -1,43 +1,49 @@
-# Radar de virales de GTA 6 · 2026-12-04
+# Radar de virales de GTA 6 · 2026-12-05
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 7 (Shorts 4, largos 3, medios 0)
+**Candidatos:** 31 (Shorts 29, largos 1, medios 1)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | Lucia gets ignored like CRAZY in GTA 6 | Scrambled Faz | 2.605.376 | ×38.4 | 0:36 | personaje de Lucia ignorado | dato sorprendente | https://youtu.be/HG12v1lODaE |
-| 2 | HOW TO GET THE MOST EXPENSIVE WATCH IN GTA 6 | SurpriseFact - Curiosities  | 2.056.910 | ×25.9 | 0:31 | conseguir reloj caro | pregunta | https://youtu.be/AhCkpzdi738 |
-| 3 | BIKE GLIDING IS BACK IN GTA 6 🔥 | Leonida Stunts | 2.520.486 | ×23.0 | 0:47 | regreso del bike gliding | dato sorprendente | https://youtu.be/JGOdskzrD9s |
-| 4 | Never Agree to Help Mattia in GTA 6 #gta #gta6 #gtavi | ObbersGTA | 1.624.644 | ×7.7 | 1:02 | no ayudar a Mattia | contradicción | https://youtu.be/Yt4XHGKvVuA |
+| 1 | GTA 6 on an OLED is insane.. #gta6 #rockstargames #grandtheftauto6 #shorts | smokeyIm2fried | 3.807.129 | ×9724.5 | 0:24 | gráficos en OLED | dato sorprendente | https://youtu.be/2xRcqzTYgNg |
+| 2 | The weirdest GTA 6 copy I've ever seen 🥀😂 #gta #funny #shorts | Anker_eufyMake | 18.623.929 | ×2826.3 | 0:27 | copia falsa de GTA 6 | otro | https://youtu.be/YJTBtI71vVY |
+| 3 | Michael Finally Found His Boat In GTA 6 #gta6 #nedluke | JamerJame | 4.405.770 | ×585.4 | 0:26 | barco de Michael | dato sorprendente | https://youtu.be/nvlVQNc6K0Q |
+| 4 | My New Favorite Thing To Do... #gta #gtavi #gta6 #carrestoration #grandtheftauto | SAMU7AI | 2.466.051 | ×405.9 | 1:18 | restauración de coches | otro | https://youtu.be/0En2pr-jCKk |
+| 5 | Gangnam styleTrend / VICE CITY / GTA 6 GAMEPLAY#shorts #viral | MR KISHAN CARTOONS  | 13.289.367 | ×306.6 | 0:08 | gameplay en Vice City | dato sorprendente | https://youtu.be/7RaNqRW94x8 |
+| 6 | The Secret to a JACKED Jason in GTA 6 🤫 (I Turned Jason Into a BEAST ) | NyxVice | 7.181.905 | ×297.9 | 0:43 | musculatura de Jason | pregunta | https://youtu.be/khW986eldUw |
+| 7 | An NPC in GTA 6 REALIZED that he's in a game | Nintendo OG | 6.224.653 | ×273.3 | 0:34 | NPC consciente de juego | dato sorprendente | https://youtu.be/03Bt4V5Bgno |
+| 8 | This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming | dimfected | 6.121.794 | ×148.0 | 0:13 | configuración de conducción | dato sorprendente | https://youtu.be/H7jkf7d_FRs |
+| 9 | What Happens If You Eat TOO MUCH in GTA 6? | GTA Verse | 3.328.496 | ×112.0 | 0:53 | efecto de comer mucho | pregunta | https://youtu.be/zpNvWyKI2wE |
+| 10 | The Bike Glide is in GTA 6 | Drifty | 3.452.826 | ×86.2 | 1:03 | truco de deslizamiento en bicicleta | otro | https://youtu.be/g8C4MlEa6_M |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | 30 Advanced Stealth Tips GTA 6 Doesn’t Tell You | Sleepy Drago | 2.142.988 | ×163.1 | 15:54 | consejos avanzados de sigilo | lista | https://youtu.be/ycphR7kiG3M |
-| 2 | Everyone is Abandoning GTA 6 for GTA 5 (Rockstar is Panicking) | Could You Survive History? | 396.911 | ×17.2 | 11:15 | comparación GTA 5 y GTA 6 | comparación | https://youtu.be/gb1TYweHeJM |
-| 3 | GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary | MKIceAndFire | 1.626.523 | ×3.2 | 2044:50 | gameplay completo en 4K | otro | https://youtu.be/0XRBBLuuFB4 |
+| 1 | Rockstar FINALLY Responds as GTA 6 Crisis Gets Worse | Could You Survive History? | 1.329.605 | ×57.5 | 8:49 | respuesta oficial de Rockstar | noticia | https://youtu.be/BtHL33F-AjA |
 
 ## Medios (3-8 min)
 
-_Ninguno hoy._
+| # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
+|---|---|---|---:|---:|---:|---|---|---|
+| 1 | I Tried to Escape GTA 6 | Frosher | 1.573.274 | ×180.7 | 6:44 | escapar del mapa | otro | https://youtu.be/GlngSbUrT9c |
 
 ## Notas
 
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 88; pasan el primer filtro: 58; descartes: no es de GTA 6 0, directo 10, pocas vistas 0, ya visto 20
-- Canales: 47 (26 con mediana guardada, 21 nuevos)
-- Candidatos (×3 y 10.000 vistas): 7; sin mediana fiable: 3
-- Gemini: 7 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 92; pasan el primer filtro: 69; descartes: no es de GTA 6 0, directo 7, pocas vistas 0, ya visto 16
+- Canales: 59 (27 con mediana guardada, 32 nuevos)
+- Candidatos (×3 y 10.000 vistas): 31; sin mediana fiable: 3
+- Gemini: 31 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **345 unidades** (3 búsquedas)
-- YouTube hoy en total: 345 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **367 unidades** (3 búsquedas)
+- YouTube hoy en total: 367 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
