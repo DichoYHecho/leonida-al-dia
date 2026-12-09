@@ -1,20 +1,24 @@
-"""Solo lectura: cuenta las publicaciones de Airtable por estado y tipo, y lista las últimas publicadas y las pendientes."""
-import collections
+"""Solo lectura: tablas de la base de Airtable y su contenido (campos, estados, últimas filas)."""
+import collections, os, requests
 import airtable
-from config import T_PUB
+from config import BASE
 
-regs = airtable.listar(T_PUB, ["Titular", "Estado", "Tipo", "Creada", "Publicada", "Para el día", "Comprobación", "Avisos", "Orden dato"])
-print("Total filas:", len(regs))
-c = collections.Counter((r["fields"].get("Estado"), r["fields"].get("Tipo")) for r in regs)
-for k, v in sorted(c.items(), key=lambda x: str(x[0])):
-    print("  ", k, v)
-pub = sorted([r for r in regs if r["fields"].get("Estado") == "Publicado"], key=lambda r: r["fields"].get("Publicada") or "", reverse=True)
-print("\nÚltimas 25 publicadas (fecha UTC de Publicada):")
-for r in pub[:25]:
-    f = r["fields"]
-    print(f"  {f.get('Publicada')} | {f.get('Tipo')} | {(f.get('Titular') or '')[:60]} | {(f.get('Comprobación') or '')[:50]}")
-print("\nPendientes (Por Revisar / Aprobado):")
-for r in regs:
-    f = r["fields"]
-    if f.get("Estado") in ("Por Revisar", "Aprobado"):
-        print(f"  {f.get('Estado')} | {f.get('Tipo')} | creada {f.get('Creada')} | {(f.get('Titular') or '')[:60]} | {(f.get('Avisos') or '')[:60]}")
+h = {"Authorization": f"Bearer {os.environ['AIRTABLE_TOKEN']}"}
+r = requests.get("https://api.airtable.com/v0/meta/bases", headers=h, timeout=60)
+print("Bases:", r.status_code, r.text[:600])
+r = requests.get(f"https://api.airtable.com/v0/meta/bases/{BASE}/tables", headers=h, timeout=60)
+print("Tablas:", r.status_code)
+if r.ok:
+    for t in r.json()["tables"]:
+        print(f"- {t['name']} ({t['id']}): campos {[f['name'] for f in t['fields']]}")
+        recs = airtable.listar(t["name"])
+        print(f"  filas: {len(recs)}")
+        for estado in ("Estado", "Tipo", "Formato"):
+            c = collections.Counter(str(x["fields"].get(estado)) for x in recs)
+            if any(k != "None" for k in c):
+                print(f"  {estado}: {dict(c)}")
+        if t["name"] != "Publicaciones":
+            for x in recs[:12]:
+                print("   ", {k: (str(v)[:70]) for k, v in x["fields"].items() if k != "Vídeo"})
+else:
+    print(r.text[:400])
