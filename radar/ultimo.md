@@ -1,50 +1,51 @@
-# Radar de virales de GTA 6 · 2026-12-09
+# Radar de virales de GTA 6 · 2026-12-10
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 16 (Shorts 12, largos 4, medios 0)
+**Candidatos:** 26 (Shorts 22, largos 3, medios 1)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 DESERVES THIS ENDING… 💀🔥 / GTA 6 Cinematic Edit #shorts | OMKAR PLAYS | 3.520.832 | ×153.2 | 0:22 | final de GTA 6 | pregunta | https://youtu.be/hDlPxW1vqbo |
-| 2 | This is why GTA 6 sold 55 MILLION Copies 🔥☠️ | Ben-Gun | 2.280.411 | ×150.7 | 0:10 | ventas de GTA 6 | dato sorprendente | https://youtu.be/2chSSVdg8A4 |
-| 3 | GTA 6 vs GTA 5 - Which Game Has best physics🔥#Shorts #GTA5 #GTA6 #GTAV #GTAVI #gta5vsgta6 | YODDHA PLAYZ | 3.650.400 | ×87.4 | 0:15 | físicas GTA 6 vs GTA 5 | comparación | https://youtu.be/fu-7NI09J5k |
-| 4 | Free GTA 6 🎮 (Working Glitch) #Walmart #Target #GTAV #GTA6 #YouTubeShorts | VerrTV | 4.335.061 | ×38.3 | 0:14 | truco de GTA 6 gratis | noticia | https://youtu.be/8EvXQu0X46s |
-| 5 | GTA 6 is a masterpiece | QuarterJade | 1.812.640 | ×22.9 | 0:44 | calidad de GTA 6 | otro | https://youtu.be/WOOcXgPJ5oE |
-| 6 | GTA 6 Lucia Hates Getting Typecast! | Cayo | 7.980.744 | ×15.3 | 0:17 | actriz de Lucia en GTA 6 | otro | https://youtu.be/u6nDxtxO5kg |
-| 7 | Top 5 GTA VI Best Moments #shorts #gta6 | Deviluke | 2.183.692 | ×9.9 | 0:50 | mejores momentos de GTA 6 | lista | https://youtu.be/ObTJ023sbDM |
-| 8 | Bandeira Secreta GTA 6 #games #gaming #gta #gta6 | Cloide | 1.814.189 | ×8.1 | 1:03 | bandera secreta en GTA 6 | otro | https://youtu.be/c-PA4LjIqYA |
-| 9 | GTA VI New Kiss or Save Run Spider-man vs Jason Duval vs Franklin Funny Epic Challenge! #s | Bruh Wat | 6.833.924 | ×6.6 | 0:40 | desafío de personajes en GTA 6 | comparación | https://youtu.be/vtMFyGwfCpc |
-| 10 | I Found Franklin’s Bike in GTA 6 😱 #gta | Danish Gamer | 2.566.465 | ×6.3 | 1:08 | moto de Franklin en GTA 6 | dato sorprendente | https://youtu.be/VZmwduTuAVs |
+| 1 | ROCKSTAR COOKED WITH GTA 6... | RENZI | 11.320.310 | ×4235.1 | 0:32 | tráiler y novedades de GTA 6 | dato sorprendente | https://youtu.be/GO8Eu2pKO6M |
+| 2 | GTA 6’s Secret Final Boss | Airsoft Randy Plays | 1.814.707 | ×1217.1 | 0:21 | jefe final secreto en GTA 6 | dato sorprendente | https://youtu.be/nYLFYfYdQ-k |
+| 3 | ❤️The End Of An Era… GTA 6 Unbelievable Ending... / #shorts #gta #gta5 #gta6 | Amaan EditZ | 2.119.605 | ×156.6 | 0:38 | final de GTA 6 | otro | https://youtu.be/4JnnPIbMn5Q |
+| 4 | When Devs Understand Their Audience too Well #gtavi #gta6 | Rarcoe Gaming | 2.907.877 | ×122.5 | 0:17 | detalles de desarrollo en GTA 6 | otro | https://youtu.be/wSiTNGgztak |
+| 5 | Being a Pirate in GTA 6 Is Completely Underrated! #gta6 #gta #grandtheftauto #grandtheftau | WeAreRPGGods | 1.179.570 | ×55.9 | 0:41 | ser pirata en GTA 6 | dato sorprendente | https://youtu.be/BGEfXSNf_dE |
+| 6 | The Good Ending We Need In Gta 6! #gta #shorts #gta5 #gta6 | EpicVerseX7r | 1.293.061 | ×55.5 | 0:58 | final alternativo de GTA 6 | otro | https://youtu.be/N5oCdujJtxY |
+| 7 | Jason : The Terminator 💀 GTA 6 | PrajaGamer | 4.194.630 | ×47.3 | 0:36 | Jason como Terminator en GTA 6 | comparación | https://youtu.be/ViZyTdsHA_c |
+| 8 | GTA 6 Has SECRET Cutscenes If You Fail the Prologue Easter Egg | Captain Eggcellent But Shorter | 1.400.232 | ×40.2 | 1:20 | cinemáticas ocultas y easter eggs | pregunta | https://youtu.be/8hsgVg9cq08 |
+| 9 | Lucia's Reactions To Different Cars #gta6 #gtavi #gtaonline | DarkViperAU | 5.642.521 | ×30.4 | 0:53 | reacciones de Lucia con coches | otro | https://youtu.be/6-kAe-WcwKc |
+| 10 | Beer is All You Need to Rob the Store in GTA 6 | Kai Inc | 1.276.415 | ×20.7 | 0:49 | robar una tienda con cerveza | dato sorprendente | https://youtu.be/dYmqd-Bkhhk |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 doesn't want you to play like this... but I love it | Tomographic | 1.717.506 | ×70.5 | 74:42 | jugabilidad de GTA 6 | contradicción | https://youtu.be/ASqFB4E3oYA |
-| 2 | I Breached The Prison UNDETECTED in GTA 6... | HJDoogan | 3.310.555 | ×41.0 | 24:59 | infiltración en prisión de GTA 6 | otro | https://youtu.be/ENVC5G6A4mY |
-| 3 | Meet the Smoothest Criminal in GTA 6! | Swagg | 1.420.516 | ×25.0 | 30:01 | criminales en GTA 6 | pregunta | https://youtu.be/xl1lDZLenDc |
-| 4 | GTA6 is Fully Running on PC... Did Rockstar make a HUGE Mistake? | JayzTwoCents | 644.304 | ×4.7 | 20:34 | GTA 6 en PC | pregunta | https://youtu.be/y2YWcvTg-h4 |
+| 1 | I Stole a Passenger Plane UNDETECTED in GTA 6... | HJDoogan | 1.234.736 | ×15.3 | 15:25 | robar avión sin ser detectado | dato sorprendente | https://youtu.be/TEwbYsRqy0c |
+| 2 | Hunting GTA 6's DEADLIEST Animals Made Me RICH! | Form GTA | 1.488.072 | ×6.2 | 25:04 | caza de animales peligrosos | dato sorprendente | https://youtu.be/iaK80IkBZ-U |
+| 3 | What Happens If You Try To Beat GTA 6 With ZERO Kills? | Vammostga | 1.574.115 | ×5.3 | 26:40 | terminar GTA 6 sin muertes | pregunta | https://youtu.be/Bq_J5gnyNe8 |
 
 ## Medios (3-8 min)
 
-_Ninguno hoy._
+| # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
+|---|---|---|---:|---:|---:|---|---|---|
+| 1 | GTA 6 - Lucia Breaks Up With Jason Scene (Lowest Relationship Level) | Dan Allen Gaming | 1.495.789 | ×49.9 | 5:23 | ruptura de Lucia y Jason | otro | https://youtu.be/s74R7LD41eA |
 
 ## Notas
 
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 78; pasan el primer filtro: 43; descartes: no es de GTA 6 0, directo 5, pocas vistas 0, ya visto 30
-- Canales: 38 (21 con mediana guardada, 17 nuevos)
-- Candidatos (×3 y 10.000 vistas): 16; sin mediana fiable: 1
-- Gemini: 16 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 82; pasan el primer filtro: 56; descartes: no es de GTA 6 0, directo 2, pocas vistas 0, ya visto 24
+- Canales: 52 (18 con mediana guardada, 34 nuevos)
+- Candidatos (×3 y 10.000 vistas): 26; sin mediana fiable: 0
+- Gemini: 26 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **337 unidades** (3 búsquedas)
-- YouTube hoy en total: 337 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **371 unidades** (3 búsquedas)
+- YouTube hoy en total: 371 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
