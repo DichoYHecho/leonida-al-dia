@@ -1,29 +1,29 @@
-# Radar de virales de GTA 6 · 2026-12-13
+# Radar de virales de GTA 6 · 2026-12-15
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 15 (Shorts 14, largos 1, medios 0)
+**Candidatos:** 20 (Shorts 19, largos 1, medios 0)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 Wins Best Score & Music Awards! 🏆 #gta #gameawards | Vice Verse | 4.897.017 | ×671.4 | 0:15 | premios música GTA 6 | noticia | https://youtu.be/03-dTkhenTE |
-| 2 | GTA 6 vs The Last of Us Part 2 – Sand Physics Comparison 💀 #gta6 #thelastofus2 #gaming #co | GameCompare | 10.982.468 | ×239.1 | 0:26 | física arena GTA 6 | comparación | https://youtu.be/I99ZjgUzIuc |
-| 3 | Jason Is Merciless ✅ GTA 6 | PrajaGamer | 15.085.443 | ×170.0 | 0:41 | personalidad de Jason | otro | https://youtu.be/ajHK_yP3grg |
-| 4 | Ranking GTA 6 Aura Farming Moments😱 | Rank All 67 | 5.601.337 | ×78.5 | 0:36 | momentos destacados GTA 6 | lista | https://youtu.be/BLK1_nZ5n3Q |
-| 5 | POV:Coolest Ending In GTA 6💝✨🥀 gta #shorts #gta5 #gta6 | RMaxxEdits | 1.957.242 | ×68.2 | 0:34 | final de GTA 6 | otro | https://youtu.be/yDLczSwCFc0 |
-| 6 | Agent Voted GTA 6 For EVERY Single Category At The Game Awards 💀😭 | DailyPlug4L | 2.224.229 | ×55.5 | 0:29 | premios Game Awards | dato sorprendente | https://youtu.be/Krkyqpn9hmw |
-| 7 | The Moment Manni L. Perez Reveals Herself As Lucia In GTA 6 | The GTA Insider | 2.266.320 | ×48.2 | 0:33 | actriz de Lucia | noticia | https://youtu.be/BMjz5LQSWcE |
-| 8 | The secret to the GTA 6 shooting range | CupppaJoe+ | 2.468.059 | ×39.5 | 1:01 | campo de tiro GTA 6 | otro | https://youtu.be/ZUbAH7i3Oe0 |
-| 9 | Finally got my forklift certification in GTA 6 🔥 | Leonida Stunts | 2.865.910 | ×38.5 | 0:40 | certificación montacargas GTA 6 | otro | https://youtu.be/63fa5iRHTVQ |
-| 10 | What Happens If You Invest In Papa Audacity's Crypto In GTA 6? | Blin. | 1.741.290 | ×35.7 | 1:18 | misión criptomoneda GTA 6 | pregunta | https://youtu.be/JUKGhBgyNpg |
+| 1 | I Called In SICK For GTA 6 🤒 | Vice City Dispatch | 10.318.898 | ×1578.5 | 1:15 | pedir baja por enfermedad | otro | https://youtu.be/YWz8uwgGEao |
+| 2 | How To Launch Your Car in GTA 6 🚗 | Craigo Games | 11.465.153 | ×1408.3 | 0:09 | lanzar coche en juego | otro | https://youtu.be/lmcem-yhs0Y |
+| 3 | Ranking the Funniest GTA 6 Moments 😂🔥 | Rank Render | 13.361.648 | ×1248.9 | 0:53 | momentos divertidos | lista | https://youtu.be/Y-c1KCKme5s |
+| 4 | Cleanest Fleeca Bank Heist in GTA 6 | 1-UP Gaming | 1.707.630 | ×1192.9 | 2:40 | robo al banco fleeca | otro | https://youtu.be/_JOjnmVxglA |
+| 5 | Super Realistic 🙏🔥 #gta6 #gta #gaming #viral #gtavi | Gstitz | 9.907.297 | ×280.0 | 0:14 | momentos realistas | dato sorprendente | https://youtu.be/rcXik06v3HM |
+| 6 | GTA VI New Character 🤯😱🔥#gta #gta6 #grandtheftauto6 #shorts | CraftVerse Paper | 8.955.877 | ×132.3 | 0:10 | nuevo personaje | dato sorprendente | https://youtu.be/a0M-BHWCOvM |
+| 7 | GTA 6 – Lucia Actress Manni L. Perez WINS Best Performance! (The Game Awards 2026) | Champs Network | 2.147.139 | ×106.7 | 2:31 | premio a mejor interpretación | noticia | https://youtu.be/3CbNSH_SBO8 |
+| 8 | 13 Years of Loyalty... And Everyone Left Trevor for GTA 6 💔 #shorts | GTA 6 UNCUT | 2.714.669 | ×86.3 | 0:14 | comparación con trevor | comparación | https://youtu.be/SKGzwSSbsQ0 |
+| 9 | O GTA 6 DESTRUIU A CARREIRA DO BISTECONE! #gta6 #gtavi #bistecone | Boobie Shorts GTA6! | 2.599.755 | ×63.8 | 1:15 | carrera de bistecone destruida | dato sorprendente | https://youtu.be/tzK_qfHIXXg |
+| 10 | GTA 6's Most Disturbing Island | toaster | 2.037.401 | ×36.8 | 1:47 | isla perturbadora | otro | https://youtu.be/YBs987Fjp6E |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | 1 in 1,000,000 GTA 6 Moments! | Red Arcade | 1.670.412 | ×4.7 | 19:57 | momentos épicos GTA 6 | dato sorprendente | https://youtu.be/38DSzmnF0U0 |
+| 1 | GTA 6 - 27 ABSURD Tips I WISH I Knew SOONER | Glooby | 1.540.460 | ×35.2 | 24:33 | consejos útiles | lista | https://youtu.be/mRDPhufpWa4 |
 
 ## Medios (3-8 min)
 
@@ -34,14 +34,14 @@ _Ninguno hoy._
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 74; pasan el primer filtro: 34; descartes: no es de GTA 6 1, directo 1, pocas vistas 4, ya visto 34
-- Canales: 30 (17 con mediana guardada, 13 nuevos)
-- Candidatos (×3 y 10.000 vistas): 15; sin mediana fiable: 0
-- Gemini: 15 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 76; pasan el primer filtro: 44; descartes: no es de GTA 6 0, directo 5, pocas vistas 0, ya visto 27
+- Canales: 34 (12 con mediana guardada, 22 nuevos)
+- Candidatos (×3 y 10.000 vistas): 20; sin mediana fiable: 0
+- Gemini: 20 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **329 unidades** (3 búsquedas)
-- YouTube hoy en total: 329 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **347 unidades** (3 búsquedas)
+- YouTube hoy en total: 347 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
