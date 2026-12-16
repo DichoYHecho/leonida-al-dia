@@ -1,8 +1,4 @@
 {
- "2026-11-15": {
-  "unidades": 330,
-  "busquedas": 3
- },
  "2026-11-16": {
   "unidades": 354,
   "busquedas": 3
@@ -113,6 +109,10 @@
  },
  "2026-12-15": {
   "unidades": 347,
+  "busquedas": 3
+ },
+ "2026-12-16": {
+  "unidades": 335,
   "busquedas": 3
  }
 }
