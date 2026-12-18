@@ -1,29 +1,30 @@
-# Radar de virales de GTA 6 · 2026-12-17
+# Radar de virales de GTA 6 · 2026-12-18
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 11 (Shorts 9, largos 2, medios 0)
+**Candidatos:** 15 (Shorts 13, largos 2, medios 0)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | He Didn't Say a Word for 13 Years… for GTA 6 🤐 | PalmRat | 1.841.392 | ×368.4 | 1:03 | promesa de silencio por retraso | dato sorprendente | https://youtu.be/6X_L7a9CE1w |
-| 2 | Ranking the Funniest GTA 6 Moments Ever 😂🔥 | XEROTA | 1.493.841 | ×57.6 | 0:49 | momentos mas divertidos | lista | https://youtu.be/Ki6KzaaSIRY |
-| 3 | The PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 / GTA 6 | Jaycerr | 1.503.280 | ×50.8 | 2:14 | guia de robo a banco | dato sorprendente | https://youtu.be/XBWfUhqvBBU |
-| 4 | 3 DETALLES QUE ROCKSTAR CORRIGIÓ EN GTA 6 | DatoSorpresa - Curiosidades | 1.669.852 | ×17.7 | 0:33 | detalles corregidos por rockstar | lista | https://youtu.be/FAETTDCpe7A |
-| 5 | GTA 6 Lucia Combat Moves Guide 🥊 | Bad Boys GTA | 1.389.297 | ×9.0 | 0:30 | movimientos de combate de lucia | otro | https://youtu.be/e8k0WJu4ckQ |
-| 6 | EL MEJOR DETALLE DE GTA 6 | Cano | 2.074.782 | ×6.4 | 0:33 | el mejor detalle del juego | dato sorprendente | https://youtu.be/TONDR0tG0qA |
-| 7 | SIMPSONS in GTA 6!🤫 #shorts #art #gta6 #simpsons | CreativeCat Moms | 3.653.202 | ×4.9 | 0:35 | los simpsons en el juego | dato sorprendente | https://youtu.be/InN4rK--r2M |
-| 8 | GTA 5 Vs GTA 6: Driving off Mountains | Ramo Akh | 1.478.379 | ×4.7 | 0:20 | conducir cayendo por montañas | comparación | https://youtu.be/KdpYJyDOTLU |
-| 9 | Bringing Lucia Back to Prison in GTA 6 #gta #gta6 #gtavi | ObbersGTA | 1.154.724 | ×4.2 | 0:35 | llevar a lucia a prisión | otro | https://youtu.be/j7OW_RFcstI |
+| 1 | She's the REAL Lucia from GTA 6 😳 (Real life vs GTA 6) | L9TA CLIPS  | 1.555.577 | ×294.0 | 0:15 | actriz de Lucia en la vida real | comparación | https://youtu.be/xNWhuaYoS2Q |
+| 2 | Find Jason Correct Face 💥 GTA VI / Art & Craft #gta6  #jasonlucia | MagicArt | 7.053.932 | ×200.4 | 0:09 | encontrar el rostro correcto de Jason | otro | https://youtu.be/Uj5ED_RPIFs |
+| 3 | GTA 6 Red Hulk Is Hiding Something in the Woods #gta6 #gta #gtavi | CrazyyLore | 1.950.802 | ×70.0 | 1:47 | Red Hulk en el bosque | otro | https://youtu.be/40r6zSYRb54 |
+| 4 | If you're bored in GTA 6 💀😭 | LocoGTA | 1.369.362 | ×69.6 | 0:23 | aburrimiento en GTA 6 | contradicción | https://youtu.be/5BKf7sH4qaA |
+| 5 | NEVER KILL RAYMOND IN GTA 6 #gta #gta6 #gtavi | WBX | 2.747.837 | ×59.0 | 1:01 | no matar a Raymond | dato sorprendente | https://youtu.be/zxusQnDU7ME |
+| 6 | New PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 / GTA 6 | Jaycerr | 1.508.507 | ×51.0 | 2:14 | guía de robo a banco | dato sorprendente | https://youtu.be/zJpcNDwAQqI |
+| 7 | Ranking GTA 6 Aura Farming Moments😱 | Rank All 67 | 3.605.883 | ×50.5 | 0:43 | ranking de momentos | lista | https://youtu.be/ZY8LznfccmI |
+| 8 | This Glitch Lets You Own Any Vehicle in GTA 6 #gta6 #gtavi #gaming #shorts | Toad Play | 2.079.651 | ×37.9 | 0:10 | glitch para tener cualquier vehículo | dato sorprendente | https://youtu.be/5wYV1aAnQo0 |
+| 9 | GTA 6 tem DETALHES que (quase) NINGUÉM VIU        #gta6 #gta #gamer #jogos #videogames #jo | Vai Tomar no Play | 1.152.103 | ×33.8 | 1:02 | detalles ocultos en GTA 6 | dato sorprendente | https://youtu.be/PyjWkzZHm1I |
+| 10 | NEVER SAVE NICOLE DURING THE HEIST IN GTA 6 #gta #gta6 #gtavi | WBX | 1.350.981 | ×29.0 | 1:01 | no salvar a Nicole en el golpe | dato sorprendente | https://youtu.be/8fbh9VdJ3NY |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 - Sniping From a Beach Tower Until the Military Sent a TANK! (6 Stars / 4K) | MrChaseMode | 1.400.948 | ×1047.0 | 23:53 | combate contra el ejercito y tanque | otro | https://youtu.be/HABhs1a-jXw |
-| 2 | O mundo de GTA 6 depois de zerar é BIZARRO | TIUKIU | 1.312.770 | ×67.4 | 20:39 | mundo tras terminar el juego | pregunta | https://youtu.be/mVntNaNmekU |
+| 1 | 39 Best Things I Learned in GTA 6 (328 Hours) | Caspahz | 1.312.217 | ×5.8 | 18:46 | mejores trucos y secretos aprendidos | lista | https://youtu.be/WhNZBLk2bvQ |
+| 2 | Building the Best Car in GTA 6 (Max Level On & Off Road Setup) | TmarTn2 | 1.274.844 | ×4.4 | 22:08 | construir el mejor coche | otro | https://youtu.be/Q28R-2Kac8o |
 
 ## Medios (3-8 min)
 
@@ -34,14 +35,14 @@ _Ninguno hoy._
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 78; pasan el primer filtro: 38; descartes: no es de GTA 6 0, directo 3, pocas vistas 0, ya visto 37
-- Canales: 31 (13 con mediana guardada, 18 nuevos)
-- Candidatos (×3 y 10.000 vistas): 11; sin mediana fiable: 0
-- Gemini: 11 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 79; pasan el primer filtro: 42; descartes: no es de GTA 6 2, directo 4, pocas vistas 0, ya visto 31
+- Canales: 35 (16 con mediana guardada, 19 nuevos)
+- Candidatos (×3 y 10.000 vistas): 15; sin mediana fiable: 0
+- Gemini: 15 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **339 unidades** (3 búsquedas)
-- YouTube hoy en total: 339 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **341 unidades** (3 búsquedas)
+- YouTube hoy en total: 341 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
