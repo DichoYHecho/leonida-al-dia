@@ -1,30 +1,29 @@
-# Radar de virales de GTA 6 · 2026-12-18
+# Radar de virales de GTA 6 · 2026-12-19
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 15 (Shorts 13, largos 2, medios 0)
+**Candidatos:** 12 (Shorts 11, largos 1, medios 0)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | She's the REAL Lucia from GTA 6 😳 (Real life vs GTA 6) | L9TA CLIPS  | 1.555.577 | ×294.0 | 0:15 | actriz de Lucia en la vida real | comparación | https://youtu.be/xNWhuaYoS2Q |
-| 2 | Find Jason Correct Face 💥 GTA VI / Art & Craft #gta6  #jasonlucia | MagicArt | 7.053.932 | ×200.4 | 0:09 | encontrar el rostro correcto de Jason | otro | https://youtu.be/Uj5ED_RPIFs |
-| 3 | GTA 6 Red Hulk Is Hiding Something in the Woods #gta6 #gta #gtavi | CrazyyLore | 1.950.802 | ×70.0 | 1:47 | Red Hulk en el bosque | otro | https://youtu.be/40r6zSYRb54 |
-| 4 | If you're bored in GTA 6 💀😭 | LocoGTA | 1.369.362 | ×69.6 | 0:23 | aburrimiento en GTA 6 | contradicción | https://youtu.be/5BKf7sH4qaA |
-| 5 | NEVER KILL RAYMOND IN GTA 6 #gta #gta6 #gtavi | WBX | 2.747.837 | ×59.0 | 1:01 | no matar a Raymond | dato sorprendente | https://youtu.be/zxusQnDU7ME |
-| 6 | New PERFECT Bank Robbery Guide (Pro Stealth) 🤯👀 / GTA 6 | Jaycerr | 1.508.507 | ×51.0 | 2:14 | guía de robo a banco | dato sorprendente | https://youtu.be/zJpcNDwAQqI |
-| 7 | Ranking GTA 6 Aura Farming Moments😱 | Rank All 67 | 3.605.883 | ×50.5 | 0:43 | ranking de momentos | lista | https://youtu.be/ZY8LznfccmI |
-| 8 | This Glitch Lets You Own Any Vehicle in GTA 6 #gta6 #gtavi #gaming #shorts | Toad Play | 2.079.651 | ×37.9 | 0:10 | glitch para tener cualquier vehículo | dato sorprendente | https://youtu.be/5wYV1aAnQo0 |
-| 9 | GTA 6 tem DETALHES que (quase) NINGUÉM VIU        #gta6 #gta #gamer #jogos #videogames #jo | Vai Tomar no Play | 1.152.103 | ×33.8 | 1:02 | detalles ocultos en GTA 6 | dato sorprendente | https://youtu.be/PyjWkzZHm1I |
-| 10 | NEVER SAVE NICOLE DURING THE HEIST IN GTA 6 #gta #gta6 #gtavi | WBX | 1.350.981 | ×29.0 | 1:01 | no salvar a Nicole en el golpe | dato sorprendente | https://youtu.be/8fbh9VdJ3NY |
+| 1 | NUNCA Reviva o Furry no GTA 6 😱 #gta6 #shorts | Mapa Aberto | 2.518.977 | ×1573.4 | 1:02 | ritual secreto furry | contradicción | https://youtu.be/cobSARj4_c4 |
+| 2 | The Best Bulletproof in GTA 6? 💥 Emancipator Stallion | Leonida Resident GTA | 936.921 | ×244.9 | 1:53 | coche blindado | pregunta | https://youtu.be/ef9_zlj2tp4 |
+| 3 | Never Help Andy in GTA 6 Because she was already addicted #gta6 #gtavi | CrazyyLore | 3.171.614 | ×113.8 | 2:10 | misión de Andy | contradicción | https://youtu.be/g0kc0QtzQFo |
+| 4 | GTA 6 Is Now Playable in VR! 🤯 | MR WHAT | 2.897.137 | ×72.0 | 0:18 | jugabilidad en realidad virtual | dato sorprendente | https://youtu.be/EOdZgGhPjZQ |
+| 5 | Never Rob This Store Clerk With a Sawed-Off Shotgun - GTA 6 | TiHOME | 2.068.131 | ×64.7 | 0:20 | asaltar a dependiente | contradicción | https://youtu.be/Ikbu7emVbvA |
+| 6 | GTA 6 How To Launch Your Car 🚀 | cryotalks | 2.118.570 | ×61.6 | 0:09 | truco para lanzar coche | otro | https://youtu.be/XTEfqwpMNiQ |
+| 7 | 🥹😓​Unbelievable Ending Of Gta 6 After 13 Year... / #gta​ #shorts​ #gta5​ #gta6​ | DPEX EDITZ | 4.078.061 | ×60.8 | 0:40 | final del juego | dato sorprendente | https://youtu.be/3vpKkN1KZDc |
+| 8 | THE MOST BADASS GTA 6 ENDING 🔥☠️#gta #gta6 #gta5 #gtav #memories #sad | REDKOREX  | 1.281.808 | ×42.2 | 0:37 | final del juego | dato sorprendente | https://youtu.be/VYB3j50fHTM |
+| 9 | This is why GTA 6 players love the Scooter Bros | Save Point | 2.110.638 | ×27.2 | 0:26 | Scooter Bros | otro | https://youtu.be/sbHCYrx_Sgo |
+| 10 | GTA VI One Play Music #gta #gta6 | CP Animations | 2.475.084 | ×16.1 | 0:10 | música del juego | otro | https://youtu.be/hV9DP5_-aac |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | 39 Best Things I Learned in GTA 6 (328 Hours) | Caspahz | 1.312.217 | ×5.8 | 18:46 | mejores trucos y secretos aprendidos | lista | https://youtu.be/WhNZBLk2bvQ |
-| 2 | Building the Best Car in GTA 6 (Max Level On & Off Road Setup) | TmarTn2 | 1.274.844 | ×4.4 | 22:08 | construir el mejor coche | otro | https://youtu.be/Q28R-2Kac8o |
+| 1 | GTA 6 Gameplay #12: $500K Lambo Rental, Rich Town Drama & Silent Heist! | AATMA YT | 1.112.893 | ×8035.3 | 50:56 | gameplay y misiones | otro | https://youtu.be/clJsYdtcXoE |
 
 ## Medios (3-8 min)
 
@@ -35,14 +34,14 @@ _Ninguno hoy._
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 79; pasan el primer filtro: 42; descartes: no es de GTA 6 2, directo 4, pocas vistas 0, ya visto 31
-- Canales: 35 (16 con mediana guardada, 19 nuevos)
-- Candidatos (×3 y 10.000 vistas): 15; sin mediana fiable: 0
-- Gemini: 15 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 78; pasan el primer filtro: 38; descartes: no es de GTA 6 0, directo 2, pocas vistas 0, ya visto 38
+- Canales: 31 (18 con mediana guardada, 13 nuevos)
+- Candidatos (×3 y 10.000 vistas): 12; sin mediana fiable: 0
+- Gemini: 12 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **341 unidades** (3 búsquedas)
-- YouTube hoy en total: 341 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **329 unidades** (3 búsquedas)
+- YouTube hoy en total: 329 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
