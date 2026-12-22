@@ -1,31 +1,32 @@
-# Radar de virales de GTA 6 · 2026-12-21
+# Radar de virales de GTA 6 · 2026-12-22
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 22 (Shorts 19, largos 3, medios 0)
+**Candidatos:** 18 (Shorts 14, largos 4, medios 0)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | in GTA 6 Jason and Lucia Are Dead… You're Playing as Their Clones.. 😱 #gta6 #shorts | @Real OrVice | 1.575.580 | ×591.2 | 1:16 | desconocido | desconocido | https://youtu.be/V3IgXYfui38 |
-| 2 | Ranking the FUNNIEST GTA 6 Animations 😂 | GTAUnlisted | 2.648.402 | ×453.3 | 0:26 | desconocido | desconocido | https://youtu.be/2-l5C9WIXxU |
-| 3 | How to Get Lucia's Viral Glasses in GTA 6 (No Store Sells Them) | LeonidaAntics | 2.332.944 | ×142.8 | 0:33 | desconocido | desconocido | https://youtu.be/1wzbJFjDYFA |
-| 4 | GTA VI Ronaldo vs Messi New Kiss Run Funny Challenge! #gta | GoalForTheCup | 5.230.851 | ×110.8 | 0:32 | desconocido | desconocido | https://youtu.be/SewyEHz77jk |
-| 5 | Find Jason Correct Face& Craft #gta6  #jasonlucia GTA VI 💥 | MagicArt | 3.861.698 | ×109.7 | 0:07 | desconocido | desconocido | https://youtu.be/mFY3rPu2YcQ |
-| 6 | NEVER Help Rosebud Free The Orca in GTA 6 (Secret Mission) | Beans World | 1.392.034 | ×101.3 | 1:04 | desconocido | desconocido | https://youtu.be/v0zxTjl6dNE |
-| 7 | Tesla Cars Now Have a Third Person View Like in GTA 6 | Human Adventures | 2.458.286 | ×79.5 | 0:39 | desconocido | desconocido | https://youtu.be/aOLi59Jjj7s |
-| 8 | I Called GTA 6 Characters in Real Life… | LIL PIZZA | 3.981.753 | ×29.9 | 0:31 | desconocido | desconocido | https://youtu.be/U27syx9j09k |
-| 9 | YOU PROBABLY MISSED WHAT HAPPENED TO EJ IN GTA VI | TheSoulless | 1.522.509 | ×26.7 | 0:27 | desconocido | desconocido | https://youtu.be/2XTjMpGGPN8 |
-| 10 | GTA 6 VS RDR 2 VS GTA 5 - Can Characters Keep Their Balance? | IGR | 2.078.598 | ×24.2 | 0:22 | desconocido | desconocido | https://youtu.be/C47tvoyKOKw |
+| 1 | I Played GTA 6 on a Pregnancy Test | MORPH | 3.624.209 | ×1273.0 | 0:32 | jugar en prueba de embarazo | dato sorprendente | https://youtu.be/0xieTNB53jk |
+| 2 | The GTA 6 Map in Real Life | PixelFlash | 1.348.273 | ×250.7 | 1:34 | mapa de Leonida en la realidad | otro | https://youtu.be/ODh721_Tq00 |
+| 3 | What Happens When You Deny Raul's Last Request in GTA 6? #gta | GTA 6 Daily | 1.113.225 | ×217.0 | 1:18 | última petición de Raul | pregunta | https://youtu.be/U-Do5zZ-D7Y |
+| 4 | GTA 6 vs GTA 5 vs GTA 4 – Falling Physics Comparison ☠️ | GRANDZILO | 4.985.408 | ×195.5 | 0:35 | comparación de físicas de caída | comparación | https://youtu.be/kwb39LaOi7M |
+| 5 | How Rockstar CAST Cal For GTA 6 | The GTA Insider | 10.529.288 | ×187.6 | 0:24 | casting de actores | otro | https://youtu.be/rjabk3IHJIU |
+| 6 | GTA VI New Kiss or Save Run Spider Man vs Ronaldo vs Messi Challenge #spiderman #ronaldo # | Blobby Rush | 2.330.097 | ×71.4 | 0:31 | desafío de personajes | otro | https://youtu.be/FnY4QPlAqNo |
+| 7 | GTA 6 Gameplay or Real Life Footage? 🎮 #GTA6 #GamingQuiz | Lucas & Kaho | 2.228.210 | ×42.0 | 1:00 | desconocido | desconocido | https://youtu.be/-ygPQ0DkKUQ |
+| 8 | Is Vicki From GTA 6 Lying To Us? | Lil Devil | 835.033 | ×38.2 | 0:45 | mentiras de Vicki | pregunta | https://youtu.be/GmXgaEJrQWw |
+| 9 | GTA 6 vs RDR2 - Insane Detail Comparison🎯 | GAMELXRD | 2.157.625 | ×30.9 | 0:16 | comparación de detalles con RDR2 | comparación | https://youtu.be/FKeA0GE6__s |
+| 10 | CLEAN $120K Robbery Escape in GTA 6 #gta6 #gaming | Legends6K | 916.107 | ×25.2 | 2:02 | escape de robo limpio | otro | https://youtu.be/H83CLNwDc5E |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | How Cloud CCTV REALLY Works in GTA 6! | TheXclusiveAce | 518.936 | ×6.5 | 11:58 | desconocido | desconocido | https://youtu.be/VegInUMJ9S0 |
-| 2 | Viajando a VICE CITY en GTA 5 | Vista Gamer | 2.139.332 | ×3.4 | 22:53 | desconocido | desconocido | https://youtu.be/dV2PMwzfkzA |
-| 3 | Was Rockstar Lying About GTA6's Rooftops and Alleys? | Any Austin | 4.511.268 | ×3.2 | 27:18 | desconocido | desconocido | https://youtu.be/mTolQeOISoA |
+| 1 | What Happens If You Use ENDGAME Knowledge In GTA 6 Chapter 1? | Beyondonyt | 905.565 | ×3430.2 | 9:59 | conocimiento avanzado en capítulo 1 | pregunta | https://youtu.be/d2rLoHY0KC4 |
+| 2 | I Robbed EVERY GANG as John Wick in GTA 6 (No Cops, 100% Stealth) | Zyro | 1.176.416 | ×89.4 | 91:39 | robar a todas las bandas sigilosamente | dato sorprendente | https://youtu.be/4gah--VGXgw |
+| 3 | GTA 6 VS GTA 5 - PLANE PHYSICS AND PLANE LOGIC | Onespot Gaming | 1.508.025 | ×9.7 | 9:40 | físicas y lógica de aviones | comparación | https://youtu.be/OEa2fjKWMPc |
+| 4 | I Robbed GTA 6’s Secret BILLIONAIRE CULT UNDETECTED | Shady | 679.541 | ×6.7 | 27:00 | robo a culto de millonarios | dato sorprendente | https://youtu.be/PVNh-lXf0zc |
 
 ## Medios (3-8 min)
 
@@ -36,17 +37,14 @@ _Ninguno hoy._
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 82; pasan el primer filtro: 52; descartes: no es de GTA 6 1, directo 5, pocas vistas 0, ya visto 24
-- Canales: 44 (19 con mediana guardada, 25 nuevos)
-- Candidatos (×3 y 10.000 vistas): 22; sin mediana fiable: 0
-- Gemini falló, queda «desconocido»: Gemini no contestó: gemini-3.5-flash-lite: Gemini 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high deman
+- Vídeos encontrados: 86; pasan el primer filtro: 49; descartes: no es de GTA 6 0, directo 8, pocas vistas 0, ya visto 29
+- Canales: 45 (19 con mediana guardada, 26 nuevos)
+- Candidatos (×3 y 10.000 vistas): 18; sin mediana fiable: 0
+- Gemini: 18 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **353 unidades** (3 búsquedas)
-- YouTube hoy en total: 353 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **355 unidades** (3 búsquedas)
+- YouTube hoy en total: 355 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
