@@ -1,50 +1,50 @@
-# Radar de virales de GTA 6 · 2026-12-23
+# Radar de virales de GTA 6 · 2026-12-24
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 17 (Shorts 13, largos 4, medios 0)
+**Candidatos:** 16 (Shorts 13, largos 2, medios 1)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | Jason Wick The Aura Duval🔥 #gtavi  #gta6 #grandtheftauto6 #grandtheftautovi | Dr Wety | 4.722.418 | ×571.2 | 0:19 | momentos y gameplay de GTA 6 | otro | https://youtu.be/tGvf2M4ITHY |
-| 2 | Restoring McQueen's Best Friend in GTA 6! 🔥 | MrWanted | 1.277.068 | ×461.0 | 0:43 | restauración de coche en GTA 6 | pregunta | https://youtu.be/W3GkWk6Ad-U |
-| 3 | ranking funniest gta6 animations 😂 | gta-player85 | 3.231.325 | ×392.1 | 0:48 | ranking de animaciones de GTA 6 | lista | https://youtu.be/-QeJOTCTPHc |
-| 4 | Glitch Inside This LOCKED Bank and Make $1M in GTA 6 🤯 | ViceCrave | 849.765 | ×89.3 | 2:16 | glitch de dinero en banco | dato sorprendente | https://youtu.be/ILFYYViUbFE |
-| 5 | Le plus gros butin de GTA 6 est ici et personne n'était censé pouvoir entrer... | Good Spawn | 884.034 | ×60.0 | 1:08 | botín oculto en GTA 6 | dato sorprendente | https://youtu.be/W2FvdB2jAdk |
-| 6 | THE MOST BADASS GTA 6 ENDING 🔥 / Gta 6 edit / #shorts #gta5 #gta #gta6 | Rynex Aditz | 2.741.964 | ×32.7 | 0:47 | final épico de GTA 6 | dato sorprendente | https://youtu.be/r7k2v4eUNPE |
-| 7 | 3 SECRET OUTFITS You Can Unlock in GTA 6 #gta6 #gaming #shorts | HeroforFun | 1.152.627 | ×27.3 | 0:30 | trajes secretos desbloqueables | lista | https://youtu.be/cCAFm5ymA_U |
-| 8 | Find Jason Correct Face/GTA VI/ Art & Craft#gta6#jasonlucia | SAMI MUSIC | 1.900.075 | ×24.4 | 0:08 | rostro correcto de Jason | otro | https://youtu.be/HLIOpCyU0qQ |
-| 9 | THE BEST DAYS OF OUR LIVES 🔥☠️ / GTA 6 Edit #gta6 #gta #gta5 #sad #memories | Rynex Aditz | 712.975 | ×8.5 | 0:47 | recuerdos y edición de GTA | dato sorprendente | https://youtu.be/32rjY7Fuc9M |
-| 10 | EL MEJOR DETALLE DE GTA 6 | Cano | 2.109.048 | ×6.5 | 1:01 | mejor detalle de GTA 6 | dato sorprendente | https://youtu.be/hSEOLXfb59w |
+| 1 | So we're all after that one NPC in gta 6 for these glasses 👓#gta6 #gaming #npc#grandthefta | Gem Zape Games | 1.793.994 | ×820.5 | 0:34 | gafas de un NPC | otro | https://youtu.be/Hly9i4rqvL4 |
+| 2 | GTA 6 - Jason Meets Bret In Different Chapters 👀 | ExoGaming | 942.055 | ×364.0 | 0:53 | encuentros con Bret por capítulos | pregunta | https://youtu.be/EJG95Ss7RM8 |
+| 3 | How to Rob Shorefront Bank Perfectly  #gta6 #gtavi #grandtheftauto6 | 1-UP Gaming | 1.192.404 | ×278.4 | 2:55 | robar el banco Shorefront | otro | https://youtu.be/KMl_cUkqF-M |
+| 4 | NEVER Swim Past This Sign in GTA 6 (Hidden Cave Location) | Beans World | 1.641.489 | ×119.5 | 1:05 | cueva submarina oculta | contradicción | https://youtu.be/qtG-lExsb-I |
+| 5 | I found GTA 7 protagonist in GTA 6 | DragonsDream | 2.787.157 | ×103.0 | 1:44 | protagonista de GTA 7 | dato sorprendente | https://youtu.be/xQ9IbZY-Sfg |
+| 6 | DaniRep VS GTA 6 🗣️💀 | Finnelpro | 1.785.188 | ×58.4 | 0:36 | momentos locos de streamers | comparación | https://youtu.be/54SCU-lSHSE |
+| 7 | Ranking the Funniest GTA 6 Moments Ever… Did I Get #1 Right? 😂🔥 | XEROTA | 1.082.399 | ×43.5 | 0:46 | momentos más divertidos | lista | https://youtu.be/cU-ObiHmqkw |
+| 8 | The Best Way To Deal With Dirty Cops In GTA 6 | Critical Geek | 1.073.827 | ×20.3 | 1:01 | tratar con policías corruptos | otro | https://youtu.be/3lvAbB88FtA |
+| 9 | El final secreto del Hulk rojo en GTA 6 #gta6 #gta #gaming | Jarled | 1.749.627 | ×19.2 | 1:02 | final secreto del Hulk rojo | noticia | https://youtu.be/QCiHQeBQJ3Q |
+| 10 | Youngest Sibling Wants GTA 6 Part 4 #shorts#comedy | Feerah Love | 725.268 | ×8.7 | 2:04 | hermano menor quiere GTA 6 | otro | https://youtu.be/Qnmb6TXVVSM |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | I Robbed GTA 6's Impossible Police Station (100% Stealth) | Cbass 2.0 | 1.440.420 | ×63.3 | 28:55 | robo sigiloso en comisaría | dato sorprendente | https://youtu.be/3mGdR3nKDZI |
-| 2 | GTA 6 VS GTA 5 - HELICOPTER PHYSICS AND HELICOPTER LOGIC | Onespot Gaming | 1.116.717 | ×7.2 | 9:06 | físicas de helicópteros | comparación | https://youtu.be/mG2HJJaPIbU |
-| 3 | I Ripped Off an NPC in GTA 6 | Sally Plays | 739.589 | ×6.0 | 11:14 | interacción con NPC en GTA 6 | otro | https://youtu.be/PzLiLtVVvhc |
-| 4 | Hunting GTA 6’s LEGENDARY Animals Made Me ULTRA RICH! | Form GTA | 864.427 | ×4.6 | 48:50 | caza de animales legendarios | dato sorprendente | https://youtu.be/zmcpbznwuqo |
+| 1 | Jason being autistic for 10 minutes straight...💀 | Mosat Clips | 3.168.055 | ×32.1 | 10:52 | comportamiento peculiar de Jason | otro | https://youtu.be/zvX8qhL9Wvs |
+| 2 | we broke up because of GTA 6 - Charlotte Dobre REACTION | Charlotte Dobre | 378.004 | ×4.6 | 47:15 | ruptura amorosa por GTA 6 | noticia | https://youtu.be/cIHq4uYZE94 |
 
 ## Medios (3-8 min)
 
-_Ninguno hoy._
+| # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
+|---|---|---|---:|---:|---:|---|---|---|
+| 1 | I Turned a Bulletproof Supercar Into the Batmobile (Maxed Off-Road Zorrusso Build) | GTA 6 Kingdom | 1.625.273 | ×517.2 | 6:42 | superdeportivo blindado estilo Batmobile | comparación | https://youtu.be/TyEKl5XrpMw |
 
 ## Notas
 
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 89; pasan el primer filtro: 51; descartes: no es de GTA 6 1, directo 3, pocas vistas 1, ya visto 33
-- Canales: 46 (23 con mediana guardada, 23 nuevos)
-- Candidatos (×3 y 10.000 vistas): 17; sin mediana fiable: 0
-- Gemini: 17 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 86; pasan el primer filtro: 47; descartes: no es de GTA 6 3, directo 4, pocas vistas 0, ya visto 32
+- Canales: 42 (20 con mediana guardada, 22 nuevos)
+- Candidatos (×3 y 10.000 vistas): 16; sin mediana fiable: 1
+- Gemini: 16 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **349 unidades** (3 búsquedas)
-- YouTube hoy en total: 349 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **347 unidades** (3 búsquedas)
+- YouTube hoy en total: 347 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
