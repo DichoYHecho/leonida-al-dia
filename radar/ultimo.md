@@ -1,27 +1,30 @@
-# Radar de virales de GTA 6 · 2026-12-25
+# Radar de virales de GTA 6 · 2026-12-26
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 18 (Shorts 18, largos 0, medios 0)
+**Candidatos:** 25 (Shorts 23, largos 2, medios 0)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 Toilet Strat: Cops Leave, Full Vault Is Yours 🚽💰 #GTAVI #GTA6Heist #GTA6BankRobbery | Syyro | 1.179.154 | ×597.3 | 1:59 | estrategia para robar bancos | dato sorprendente | https://youtu.be/zLPx3007vdU |
-| 2 | GTA 6 Saved Their Marriage | People Zoo | 2.339.386 | ×530.8 | 1:24 | matrimonio salvado por el juego | dato sorprendente | https://youtu.be/Di-F0DMWhmo |
-| 3 | GTA 6 Developers Didn't Expect Players to Be This Creative | TiHOME | 11.751.841 | ×367.5 | 0:16 | creatividad de los jugadores | contradicción | https://youtu.be/NyiIVTjqJEE |
-| 4 | PROBANDO EL FRANCOTIRADOR de Fortnite EN GTA VI !!! #gta6 #danirep #nuevo #videojuegos #gt | Beast Of GTAVI | 1.598.674 | ×325.9 | 0:38 | probando francotirador en el juego | otro | https://youtu.be/sPPtMrT9uK0 |
-| 5 | He Explains Why GTA 6 Isn't Fun Anymore | GTA VibeRush | 1.090.140 | ×104.8 | 0:29 | por qué ya no divierte | pregunta | https://youtu.be/rG5-qsk2f-Y |
-| 6 | Cuando te enteras que tu padre trabaja para GTA VI #gta6 | KyritoGTA | 1.329.029 | ×73.5 | 1:20 | desconocido | desconocido | https://youtu.be/_c6B9oHc8Gg |
-| 7 | Big Play Ground 🥰😅 #gullibulli #cartoon #short #gta V #gta VI #new #reel | AWDHESH KI MASTI | 2.072.192 | ×33.0 | 0:17 | jugabilidad y animaciones | otro | https://youtu.be/sWpinZWPiLI |
-| 8 | Michael Jai White Reveals His First GTA 6 Audition | GTA HeatSide | 5.681.037 | ×32.1 | 0:38 | audición del actor principal | noticia | https://youtu.be/g_CDsyqczaQ |
-| 9 | Boom Clap Trend / VICE CITY / GTA 6 GAMEPLAY #shorts #viral | Chetvika Shorts | 6.469.523 | ×28.3 | 0:11 | jugabilidad en Vice City | otro | https://youtu.be/aVBLfxduli8 |
-| 10 | GTA 6 HUMILLADO POR UN JUEGO DE HACE 40 AÑOS 😂  #gta #gta6 #gtav #gtasanandreas | Felipe HG | 1.049.726 | ×20.8 | 1:12 | comparación con juego antiguo | comparación | https://youtu.be/YNHcEZXWIQc |
+| 1 | How To Get The Fastest Getaway Car In GTA 6 (Location) #gta6 #gta6cars #tutorial | Ng 47 | 947.665 | ×4668.3 | 1:35 | coche de huida en GTA 6 | pregunta | https://youtu.be/c2oDkfOxSfY |
+| 2 | How to get the fastest car in GTA 6, the Sultan hot rod build hits 10.2 speed with nitrous | Finally Offline | 745.559 | ×4546.1 | 0:25 | coche más rápido en GTA 6 | pregunta | https://youtu.be/W4jB127Q_vg |
+| 3 | Rockstar has to see this 😂 gta 6 gameplay #gta6 #gtavi #rockstargames #fyp #gtamods | The_RoushRstar | 1.486.542 | ×1649.9 | 1:00 | jugabilidad de GTA 6 | otro | https://youtu.be/LcOcAuWFce8 |
+| 4 | Ranking The Best GTA 6 Gift moments 🎮🔥 #shorts #gta6 #gaming | TierTheory | 1.794.232 | ×402.2 | 0:30 | ranking de regalos de GTA 6 | lista | https://youtu.be/Ob3AB-ytwrk |
+| 5 | Jason Morgan The Arthur Duval🔥#gtavi #gta6 #grandtheftauto6 #grandtheftautovi #arthurmorga | Dr Wety | 2.781.361 | ×336.4 | 0:18 | momentos de acción en GTA 6 | otro | https://youtu.be/C-7M2DdEx7A |
+| 6 | Jason Speaks With His REAL Voice in ... GTA 6 | All-Around Player Gaming | 765.750 | ×322.4 | 0:28 | voz real de Jason en GTA 6 | otro | https://youtu.be/8OpKxcj6SyY |
+| 7 | Boom Clap Trend  😱 / VICE CITY /GTA 6 GAMEPLAY#shorts #viral | Miss Chameli Magic | 22.609.309 | ×298.7 | 0:09 | gameplay de Vice City en GTA 6 | otro | https://youtu.be/KV2GlW28crU |
+| 8 | Try this when ripping out ATMs in GTA 6 | CupppaJoe5 | 3.363.015 | ×256.8 | 1:06 | misterios de GTA 6 | pregunta | https://youtu.be/mOlZNX2F4QA |
+| 9 | Essa NPC Usa o Item Mais Raro do GTA 6! | Artioli Garage | 1.031.640 | ×135.9 | 0:43 | objeto raro de NPC en GTA 6 | dato sorprendente | https://youtu.be/a8O6dMAHUkQ |
+| 10 | Yes Rockstar Made Two Different Cutscenes For This - GTA6 | Brother Foller | 3.073.558 | ×134.8 | 0:41 | cinemáticas diferentes en GTA 6 | dato sorprendente | https://youtu.be/MCBPpqHGBUw |
 
 ## Top 10 largos (≥ 8 min)
 
-_Ninguno hoy._
+| # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
+|---|---|---|---:|---:|---:|---|---|---|
+| 1 | Trying to understand Professional Vs. Hardened in GTA 6 | Lord Iro | 982.294 | ×49.5 | 11:19 | dificultad profesional y hardened en GTA 6 | otro | https://youtu.be/sJZGxF2liHs |
+| 2 | HE VUELTO A GTA 5 ONLINE DESPUES DE JUGAR A GTA 6 | DaniRep / +6 Vídeos Diarios De GTA 5 Onl | 970.011 | ×4.4 | 21:56 | volver a GTA 5 Online | otro | https://youtu.be/DKDojLWztWg |
 
 ## Medios (3-8 min)
 
@@ -32,14 +35,14 @@ _Ninguno hoy._
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 84; pasan el primer filtro: 46; descartes: no es de GTA 6 1, directo 5, pocas vistas 0, ya visto 32
-- Canales: 42 (20 con mediana guardada, 22 nuevos)
-- Candidatos (×3 y 10.000 vistas): 18; sin mediana fiable: 0
-- Gemini: 18 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 87; pasan el primer filtro: 51; descartes: no es de GTA 6 1, directo 2, pocas vistas 0, ya visto 33
+- Canales: 46 (22 con mediana guardada, 24 nuevos)
+- Candidatos (×3 y 10.000 vistas): 25; sin mediana fiable: 0
+- Gemini: 25 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
-- YouTube esta ejecución: **347 unidades** (3 búsquedas)
-- YouTube hoy en total: 347 de 2000 unidades; 3 de 6 búsquedas
+- YouTube esta ejecución: **351 unidades** (3 búsquedas)
+- YouTube hoy en total: 351 de 2000 unidades; 3 de 6 búsquedas
 - Gemini: 1 llamada de texto, 0 de voz
 - Acceso: permiso del canal (GOOGLE_YT_REFRESH_TOKEN), ámbitos: youtube.force-ssl
