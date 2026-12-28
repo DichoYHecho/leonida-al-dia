@@ -1,8 +1,4 @@
 {
- "2026-11-27": {
-  "unidades": 336,
-  "busquedas": 3
- },
  "2026-11-28": {
   "unidades": 352,
   "busquedas": 3
@@ -113,6 +109,10 @@
  },
  "2026-12-27": {
   "unidades": 353,
+  "busquedas": 3
+ },
+ "2026-12-28": {
+  "unidades": 351,
   "busquedas": 3
  }
 }
