@@ -130,8 +130,8 @@
   "n": 30
  },
  "UC1bwliGvJogr7cWK0nT2Eag": {
-  "fecha": "2026-12-04",
-  "mediana": 506222.0,
+  "fecha": "2026-12-31",
+  "mediana": 151056.5,
   "n": 30
  },
  "UCXin0u5SrVEBjn5LhOoG97A": {
@@ -1145,8 +1145,8 @@
   "n": 30
  },
  "UChGAql7I4IIYuF2UT0-YV4A": {
-  "fecha": "2026-12-11",
-  "mediana": 74893.0,
+  "fecha": "2026-12-31",
+  "mediana": 54344.0,
   "n": 30
  },
  "UCvysQIi63CrkA30wFVP0nfQ": {
@@ -1730,8 +1730,8 @@
   "n": 30
  },
  "UCW0iXS7rlCwB7Fy6cKab41g": {
-  "fecha": "2026-12-21",
-  "mediana": 16332.5,
+  "fecha": "2026-12-31",
+  "mediana": 46421.0,
   "n": 30
  },
  "UCpHpLD-URpThtttHTxefZ4A": {
@@ -1795,8 +1795,8 @@
   "n": 30
  },
  "UCCtRBnIbKSe7TI2ipCVNRfA": {
-  "fecha": "2026-12-22",
-  "mediana": 1943661.0,
+  "fecha": "2026-12-31",
+  "mediana": 1271878.0,
   "n": 30
  },
  "UClyaE8A5xitmnbMLdmB2NCw": {
@@ -2488,5 +2488,70 @@
   "fecha": "2026-12-30",
   "mediana": 725419,
   "n": 9
+ },
+ "UCOt6g8QCd6IdFCqHhhzdo-w": {
+  "fecha": "2026-12-31",
+  "mediana": 12943.5,
+  "n": 10
+ },
+ "UCW3xEGjKfPc3SVXtPLPop8w": {
+  "fecha": "2026-12-31",
+  "mediana": 31462.5,
+  "n": 4
+ },
+ "UCEa9QjhZUzH8V2S8yVgXzzg": {
+  "fecha": "2026-12-31",
+  "mediana": 7569.0,
+  "n": 30
+ },
+ "UCQK_cRi7J_9j5AqOqsGm3qA": {
+  "fecha": "2026-12-31",
+  "mediana": 40310.0,
+  "n": 30
+ },
+ "UCsiapWdXovGZNPoQH4wvjBQ": {
+  "fecha": "2026-12-31",
+  "mediana": 540.0,
+  "n": 30
+ },
+ "UCWrNHYVwFmHEP3VkG0WgQRg": {
+  "fecha": "2026-12-31",
+  "mediana": 83204.0,
+  "n": 30
+ },
+ "UC34pXjQ0OzaZMRgUDUENOtg": {
+  "fecha": "2026-12-31",
+  "mediana": 4437.0,
+  "n": 30
+ },
+ "UCCKrDdm73GHmGe-kQrLfnhg": {
+  "fecha": "2026-12-31",
+  "mediana": 17835.0,
+  "n": 30
+ },
+ "UCdjfX76NK5ghCpy4b88CvGA": {
+  "fecha": "2026-12-31",
+  "mediana": 5900.5,
+  "n": 30
+ },
+ "UCe942fQy9Y5nvU2GJL-PifQ": {
+  "fecha": "2026-12-31",
+  "mediana": 8336.5,
+  "n": 30
+ },
+ "UCe69R_tdV0ehNc0kk-oUy4g": {
+  "fecha": "2026-12-31",
+  "mediana": 33115.0,
+  "n": 30
+ },
+ "UCBBrnZjF6kQl1bSIbz0bvug": {
+  "fecha": "2026-12-31",
+  "mediana": 1048.0,
+  "n": 30
+ },
+ "UCEGkwACVoVyIcYSoxzBcStg": {
+  "fecha": "2026-12-31",
+  "mediana": 5319.0,
+  "n": 30
  }
 }
