@@ -1,43 +1,46 @@
-# Radar de virales de GTA 6 · 2026-12-31
+# Radar de virales de GTA 6 · 2027-01-01
 
 Vídeos de los últimos 7 días con ≥ ×3 la mediana de su canal y ≥ 10.000 vistas. Ordenados por ×media. Solo referencia de estructura: no se copia texto, audio ni imagen.
 
-**Candidatos:** 24 (Shorts 23, largos 1, medios 0)
+**Candidatos:** 17 (Shorts 14, largos 2, medios 1)
 
 ## Top 10 Shorts (≤ 3 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 # | iDeaLPlay | 2.298.402 | ×4256.3 | 0:55 | regalo de año nuevo | otro | https://youtu.be/Qtxo5EyDA3U |
-| 2 | Does your hair naturally grow in GTA 6 ? #shorts #gta #gaming #games #gta6 #evolution | Mr_Vice | 1.021.942 | ×975.1 | 0:35 | crecimiento de cabello | pregunta | https://youtu.be/qJR29Qjz58A |
-| 3 | GTA 6: Tiny Lucia Hides From a Vice City Cop by Becoming the Sidewalk 😳 #Shorts | Tiny Vice City | 6.393.787 | ×494.0 | 0:31 | Lucia se esconde | otro | https://youtu.be/z1l4j1BUnMA |
-| 4 | Don't Pull a Gun on GTA 6's Unbeatable Boxer 💀 | TechUnhidden | 2.082.161 | ×469.3 | 0:42 | luchador invencible | contradicción | https://youtu.be/cN_pgH2O_-s |
-| 5 | The Real Voices Behind GTA (GTA 6 to Vice City) 🎙️ | Ataberk YİĞİT | 3.538.707 | ×467.5 | 0:36 | voces reales de GTA | otro | https://youtu.be/ZXTZ-aFmEVM |
-| 6 | BRO REFUSED TO EVEN SAY TREVOR'S NAME 💀 / GTA VI #shorts | HPlays Shorts | 1.688.546 | ×286.2 | 0:15 | mención de Trevor | dato sorprendente | https://youtu.be/4cOtpY-FM-k |
-| 7 | Never Ever Take Money From This Statue In GTA 6 🔥 | Gamer Time | 1.601.583 | ×192.1 | 0:57 | estatua en GTA 6 | contradicción | https://youtu.be/iJ8eODr9Nf8 |
-| 8 | Ele tentou viajar de avião SEM PASSAGEM no GTA 6 #shorts | Rodzonee | 911.278 | ×152.7 | 1:14 | viaje en avión sin pasajero | otro | https://youtu.be/xYqu_7WAY9w |
-| 9 | GTA 6: So klaust du den blauen Whisler Yours Elegy! | TRunDeX  | 728.982 | ×137.1 | 1:17 | robar el Elegy azul | otro | https://youtu.be/0zJZmrsJNJ4 |
-| 10 | los peores bugs de gta 6 | Yellow Santo | 1.872.528 | ×105.0 | 0:42 | peores bugs de GTA 6 | otro | https://youtu.be/y91_Hekw390 |
+| 1 | 😍🎮 Jugar GTA VI con Jason y Lucía se siente así 💕👀#GTAVI #GTA6 | RockerStrocker | 6.071.758 | ×8421.3 | 0:10 | jugar con Jason y Lucía | dato sorprendente | https://youtu.be/W94MpHaAOsw |
+| 2 | Older Jason & Lucia Clones Attack You in GTA 6?! 😱 #GTA6 #Shorts | Leonida Replays | 1.572.415 | ×5536.7 | 0:46 | ataque de clones en GTA 6 | pregunta | https://youtu.be/Hgn5MhgbEQ0 |
+| 3 | ROCKSTAR TRULY COOKED WITH GTA 6... | RENZI | 1.690.189 | ×320.4 | 2:04 | calidad de GTA 6 | dato sorprendente | https://youtu.be/qwf360_Se2I |
+| 4 | This Is Why I Love GTA 6🤯 | Opulent Halo | 1.989.054 | ×200.8 | 1:57 | jugabilidad de GTA 6 | dato sorprendente | https://youtu.be/pJZ7KpjMuys |
+| 5 | Others GTA VI Players vs Last Player Is a Crazy Fan ☠️🤯 #gta6 #shorts #viral | YaraFlex | 1.806.989 | ×187.2 | 0:54 | jugadores versus fan loco | comparación | https://youtu.be/Y6J8co4-ijI |
+| 6 | Nadie se dio cuenta de que Franklin está oculto en GTA 6 y que su moto estaba desde el ini | Ben Bigggggggg | 1.733.845 | ×114.5 | 1:16 | Franklin oculto en GTA 6 | noticia | https://youtu.be/NJIdwK6lvqw |
+| 7 | This CAR DUPLICATION GLITCH Makes FREE MONEY in GTA 6! #gta6 #shorts | Next Level Games | 2.561.418 | ×90.2 | 0:32 | truco de duplicar autos | dato sorprendente | https://youtu.be/g1ECEUL_-m4 |
+| 8 | GTA 6 - 99% of Players Didn’t Know This | NIXNE | 684.233 | ×89.1 | 1:00 | secreto de fuegos artificiales | dato sorprendente | https://youtu.be/bq1pQ5TzEWg |
+| 9 | Is it Possible to Escape a 6 Star Robbery in GTA VI? | Tactix | 1.573.135 | ×67.0 | 2:00 | escapar de seis estrellas | pregunta | https://youtu.be/JZ0KjqNi2ps |
+| 10 | GTA 6 Vs GTA 5 🤯🔥 #gta6 #gta5 #shorts | Mini-Top | 1.520.353 | ×37.0 | 0:13 | comparación entre GTA 6 y GTA 5 | comparación | https://youtu.be/RFhdqSYV4ko |
 
 ## Top 10 largos (≥ 8 min)
 
 | # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
 |---|---|---|---:|---:|---:|---|---|---|
-| 1 | GTA 6 Gameplay Walkthrough FULL GAME [4K PS5 PRO] - No Commentary | MKIceAndFire | 688.903 | ×4.6 | 2004:39 | guía de juego completa | otro | https://youtu.be/YQoQwd9qwrk |
+| 1 | I Broke GTA 6's Chapter 1 Finale and Found Secret Cutscenes | Vice Pro | 926.768 | ×654.0 | 12:37 | final del capítulo 1 y secretos | otro | https://youtu.be/DjoGNu-8wNs |
+| 2 | You've been robbing banks WRONG this whole time in GTA 6... | ShawnP | 901.191 | ×20.3 | 16:10 | forma correcta de robar bancos | dato sorprendente | https://youtu.be/dZSgdctfbzI |
 
 ## Medios (3-8 min)
 
-_Ninguno hoy._
+| # | Título | Canal | Vistas | ×media | Duración | Tema | Gancho | Enlace |
+|---|---|---|---:|---:|---:|---|---|---|
+| 1 | Dr. Doom invades Military Base - GTA 6 Doom Mod (SansStorm) | TheSansStorm | 984.306 | ×130.9 | 3:56 | mod de Doctor Doom en GTA 6 | otro | https://youtu.be/tdsn9u81OV4 |
 
 ## Notas
 
 - Búsqueda «GTA 6» (es): 50 vídeos
 - Búsqueda «GTA 6»: 50 vídeos
 - Búsqueda «GTA VI»: 50 vídeos
-- Vídeos encontrados: 82; pasan el primer filtro: 45; descartes: no es de GTA 6 0, directo 2, pocas vistas 0, ya visto 35
-- Canales: 37 (20 con mediana guardada, 17 nuevos)
-- Candidatos (×3 y 10.000 vistas): 24; sin mediana fiable: 5
-- Gemini: 24 vídeos etiquetados (1 llamada)
+- Vídeos encontrados: 89; pasan el primer filtro: 40; descartes: no es de GTA 6 0, directo 7, pocas vistas 0, ya visto 42
+- Canales: 35 (18 con mediana guardada, 17 nuevos)
+- Candidatos (×3 y 10.000 vistas): 17; sin mediana fiable: 4
+- Gemini: 17 vídeos etiquetados (1 llamada)
 
 ## Cupo gastado
 
